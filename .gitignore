@@ -1,0 +1,33 @@
+# Build output
+build/
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled libraries
+*.slo
+*.lo
+*.gch
+*.pch
+*.so
+*.dylib
+*.dll
+*.lai
+*.la
+*.a
+*.lib
+*.smod
+*.mod
+*.d
+*.app
