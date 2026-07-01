@@ -104,6 +104,12 @@ When you run the solver, you'll see an interactive menu:
 | IDDFS | Yes | O(d) | Medium scrambles (≤7 moves) |
 | IDA* | Yes | O(d) | Deep scrambles (≤15 moves) |
 
+## Memory Constraints & Benchmarking
+
+When using the **BFS** solver, the program keeps all explored cube states in memory. Due to the high branching factor (18 possible moves per state), a scramble of just 5 or 6 moves can generate over a million states. On compilers with standard memory limits, this can easily exceed available RAM and cause a `std::bad_alloc` crash. 
+
+This limitation is precisely why **IDDFS** and **IDA\*** are implemented in this engine. They provide the exact same shortest-path guarantees as BFS, but operate with the $O(d)$ memory efficiency of DFS. This completely eliminates memory allocation crashes, allowing the engine to solve much deeper scrambles.
+
 ## Technologies
 
 - **Language**: C++14
